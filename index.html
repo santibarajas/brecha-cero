@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Brecha Cero</title>
+
+<link rel="stylesheet" href="estilos.css">
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+
+<body>
+
+
+
+<header>
+
+<div class="logo">
+BC
+</div>
+
+<h1>Brecha Cero</h1>
+
+<p>
+Tecnología para combatir la pobreza digital
+</p>
+
+</header>
+
+
+
+
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+
+<a href="#datos">Datos</a>
+
+<a href="#galeria">Galería</a>
+
+<a href="#faq">FAQ</a>
+
+<a href="#video">Video</a>
+
+</nav>
+
+
+
+
+
+
+<section id="inicio">
+
+<h2>¿Qué es la pobreza digital?</h2>
+
+<p>
+
+La pobreza digital ocurre cuando una persona no tiene acceso a internet,
+dispositivos o conocimientos tecnológicos.
+
+Esto limita educación, empleo y participación social.
+
+</p>
+
+</section>
+
+
+
+
+
+
+
+<section id="datos">
+
+<h2>ODS 1: Fin de la pobreza</h2>
+
+<h3>Problemáticas sociales prioritarias</h3>
+
+
+<div class="chart-contenedor">
+
+<canvas id="miGrafica"></canvas>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section id="galeria">
+
+<h2>Realidades de la pobreza</h2>
+
+
+<div class="carousel-container">
+
+
+<div class="carousel-slide">
+
+<img src="imagen1.jpg" class="active">
+
+<img src="imagen2.jpg">
+
+<img src="imagen3.jpg">
+
+<img src="imagen4.jpg">
+
+<img src="imagen5.jpg">
+
+<img src="imagen6.jpg">
+
+</div>
+
+
+
+<button id="prevBtn">
+
+❮
+
+</button>
+
+
+
+<button id="nextBtn">
+
+❯
+
+</button>
+
+
+
+
+<div class="dots-container">
+
+<span class="dot active"></span>
+
+<span class="dot"></span>
+
+<span class="dot"></span>
+
+<span class="dot"></span>
+
+<span class="dot"></span>
+
+<span class="dot"></span>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section id="faq">
+
+
+<h2>ODS 1: Preguntas frecuentes</h2>
+
+
+
+<div class="pregunta">
+
+¿Qué busca el ODS 1?
+
+</div>
+
+<div class="respuesta">
+
+Busca poner fin a la pobreza en todas sus formas.
+
+</div>
+
+
+
+
+<div class="pregunta">
+
+¿Por qué existe la pobreza?
+
+</div>
+
+<div class="respuesta">
+
+Por desigualdad social, falta de oportunidades y acceso limitado a recursos.
+
+</div>
+
+
+
+
+<div class="pregunta">
+
+¿Cómo podemos ayudar?
+
+</div>
+
+<div class="respuesta">
+
+Promoviendo educación, empleo digno e inclusión social.
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<section id="video">
+
+
+<h2>Video del proyecto</h2>
+
+
+<div class="video">
+
+
+<video controls>
+
+<source src="Video brecha cero.mp4" type="video/mp4">
+
+</video>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<button class="top" onclick="subir()">
+
+↑
+
+</button>
+
+
+
+
+
+
+<footer>
+
+Nopales de Chimalhuacán · ODS 1 · 2026
+
+</footer>
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
